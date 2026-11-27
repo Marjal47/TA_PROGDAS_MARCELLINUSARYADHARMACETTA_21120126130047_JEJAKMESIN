@@ -25,4 +25,4 @@ layanan, hingga odometer, dan menampilkannya per kendaraan.
 ## Cara Menjalankan
 1. Taruh folder project di `xampp/htdocs/`
 2. Start Apache
-3. Buka `http://localhost/TA_PROGDAS_JejakMesin/index.php`
+3. Buka `http://localhost/TA_PROGDAS_MARCELLINUSARYADHARMACETTA_21120126130047_JEJAKMESIN/index.php`
